@@ -41,5 +41,13 @@ coverage/
 _old_procurement-platform/
  prototype/
 
+# Downloads / artifacts
+git-portable.exe
+
 # Handover docs
 *.docx
+
+# Local dev
+nodejs/
+data/
+
